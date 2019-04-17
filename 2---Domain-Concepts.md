@@ -1,11 +1,11 @@
 The application can be broken down into the below separate areas of functionality
 
-#Instruments
+# Instruments
 We shall use 'instrument' to represent the generic name for a financial product such as a 'stock'.  Typically, a stock is traded (listed) on one (or more) exchanges who can provide data on that instrument as well as pricing information.
 
 Information on stocks can typically be obtained from 3rd party market providers, but for the purpose of this project, we shall to keep things simple limit the universe of available stocks to a locally stored list.
 
-#Prices
+# Prices
 We would need to display updated prices for each instrument (stock) shown to the user.... 
 
 Although we would want to eventually retrieve real free market price feed from a provider like [Quandl](https://www.quandl.com/data/FSE-Frankfurt-Stock-Exchange) it may be faster to start with a simplistic approach of generate fake prices using an algorithm that can produce random (but realistic looking) prices for each stock using an algorithm such as [this one](https://stackoverflow.com/questions/8597731/are-there-known-techniques-to-generate-realistic-looking-fake-stock-data):
@@ -15,7 +15,7 @@ A buy (or sell) action that the user initiates is referred to as an **Order**.  
 
 There are many types of orders but in our case we shall support only MARKET ORDERS.   A MARKET ORDER refers to a request to trade at the current market price whatever that may be.
 
-#Exchange
+# Exchange
 In the real world, this would be an electronic exchange where the buy and sell orders from many customers get matched for execution in real-time.  In our project this will be a simplistic implementation simply confirms the trade after introducing a bit of time delay.  
 
 Note In reality orders would also pass through an intermediary broker, and would incur various execution and exchange fees which are being ignored in our demo project. 

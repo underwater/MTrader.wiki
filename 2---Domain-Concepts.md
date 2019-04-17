@@ -18,3 +18,9 @@ There are many types of orders but in our case we shall support only MARKET ORDE
 In the real world, this would be an electronic exchange where the buy and sell orders from many customers get matched for execution in real-time.  In our project this will be a simplistic implementation simply confirms the trade after introducing a bit of time delay.  
 
 Note: In reality orders would also pass through an intermediary broker, and would incur various execution and exchange fees which are being ignored in our demo project. 
+
+# Trade Book
+When an order is confirmed, it is put in a trade book which records it as a 'filled' (i.e. confirmed) order.  This entry will be the basis for a large number of accounting related reports which indicate to the portfolio manager, the current held position, any profit or loss realized etc.
+
+# Portfolio
+Each trade is typically allocated (assigned) to a particular portfolio (which is the 'bucket' that holds the investments).  The portfolio entity typically has a lot of meta data that describes any restrictions to various instruments, or limits on the positions that can be held etc.
